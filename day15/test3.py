@@ -14,9 +14,8 @@ for i in range(len(numbers)):
         Rindex=len(numbers)
         break
     elif numbers[i]<=target:
-        Lindex=i   
-        Rindex=Lindex+1 
-    
+        Rindex=i+1
+        
 print(Rindex)        
 numbers.append(0)
 i=len(numbers)-2

@@ -23,7 +23,7 @@ def CheckEmpty(front, rear):
         print("Queue is not empty")
 
 
-queue = []*5
+queue = [0]*5
 
 front = -1
 rear = -1

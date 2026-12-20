@@ -1,13 +1,14 @@
 def getPalindrome(numbers):
-    sum=0
-    i=0
-    while i<len(numbers):
-        if numbers[i]%2==0:
-            sum=sum+numbers[i]
-        i=i+1
-    print(sum)
-    return sum;
-            
+    i=len(numbers)-1
+    
+    while i>=0 :
+        nlist= nlist+ [numbers[i]]
+        i=i-1       
+    if nlist==numbers:
+        print("palindrome")
+    else:
+        print("Not")
+    return nlist;
     
 plist=[0]*6
 i=0

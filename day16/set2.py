@@ -5,4 +5,3 @@ while i<=3:
     s.add(value)
     i=i+1
 print(s)
-print(type(s))
